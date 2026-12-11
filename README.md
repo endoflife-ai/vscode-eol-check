@@ -44,7 +44,7 @@ The status bar shows the state: `EOL: on`, `EOL: key needed`, `EOL: limit reache
 
 ## Data
 
-EOL dates sourced from [endoflife.ai](https://endoflife.ai) — free lifecycle intelligence for 700+ products, updated daily. Results are cached for 1 hour to minimise API calls.
+EOL dates sourced from [endoflife.ai](https://endoflife.ai) — free lifecycle intelligence for 800+ products, updated daily. Results are cached for 1 hour to minimise API calls.
 
 ## API & rate limits
 
@@ -58,7 +58,7 @@ When the daily limit of a key is reached, pins are marked as not checked until t
 
 ## REST API
 
-Everything this integration shows is also available as a REST API — EOL dates and EOL Risk Scores for 700+ products, with an [OpenAPI 3.0 spec](https://api.endoflife.ai/openapi.json) you can import straight into Postman, Insomnia, or your codegen tool.
+Everything this integration shows is also available as a REST API — EOL dates and EOL Risk Scores for 800+ products, with an [OpenAPI 3.0 spec](https://api.endoflife.ai/openapi.json) you can import straight into Postman, Insomnia, or your codegen tool.
 
 ```bash
 curl -H "X-API-Key: your_key_here" https://api.endoflife.ai/v1/score/nodejs/18
